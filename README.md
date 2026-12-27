@@ -1,52 +1,24 @@
-## Hi there, I'm Dharshak <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+## Hi, I'm Dharshak 👋
 
+I'm a backend-leaning full stack engineer in Hyderabad, India. I work at M2P Fintech, where I've built a KYC solution with Node.js, Express and React.
 
+Before that, I worked on a no-code platform for automating business processes at Real Variable, and built a dashboard for application logs and metrics with Prometheus and Grafana. I have a master's in IT from IIIT Hyderabad.
 
-## 🎓 I'm a Web Developer| Javascript and ML enthusiast | Java, Python, C++ !!
+Outside work, I like building small apps for my own devices.
 
-- 📚 Python is my first love. And others I know are Java, C++
-- Love to learn new things
-- 🌱 I’m currently learning everything #evolving (React, Angular in recent)🤣
-- 👯 I’m looking to collaborate with other content creators
-- 🥅 2021 Goals: Find an oppurtunity/job as a Software deveoper (Front-end, Back-end, or Full stack)
-- ⚡ Call me dharshak
+### Things I've built
 
+- **[oneLauncher](https://github.com/dharshakch97/oneLauncher)**: a home screen for Android TV that you personalize from your phone by scanning a QR code. Built with React Native and Kotlin, now in beta.
+- **[Drop](https://github.com/dharshakch97/drop-app)**: a desktop app for keeping text snippets, notes and files. Built with Electron and SQLite, with an [Express and PostgreSQL backend](https://github.com/dharshakch97/drop-server).
+- **[Sorting visualizer](https://github.com/dharshakch97/sort-visualizer)**: watch bubble, insertion, selection, merge and quick sort run step by step. [Try it live](https://dharshakch97.github.io/sort-visualizer/).
 
-## :email: Connect with me:
+### What I work with
 
-[<img align="left" alt="dharshakch97 | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="ur__harsha | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="dharshak97 | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-[<img align="left" alt="dharshak | dev.to" width="22px" src="https://d2fltix0v2e0sb.cloudfront.net/dev-badge.svg" />][dev.to] 
+- **Languages:** JavaScript, TypeScript, Python, Java
+- **Backend:** Node.js, Express, PostgreSQL, MongoDB
+- **Frontend:** React, React Native, Tailwind CSS
+- **Infrastructure:** Docker, AWS, GitHub Actions, Prometheus, Grafana
 
-<br />
-<br />
+### Find me
 
-## 🧰 Languages and Tools:
-
-<p align="left">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" height="30" width="26" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="Html" height="30" width="26" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="Css" height="30" width="26" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="Javascript" height="30" width="26" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" alt="Github" height="30" width="26" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" alt="MySQL" height="30" width="26" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" alt="VSCode" height="30" width="26" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="Git" height="30" width="26" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/linux/linux.png" alt="Linux" height="30" width="26" style="vertical-align:top; margin:4px">
-</p>
-<br />
-
----
-## :trophy: My Github Stats:
-
-</br>
-
-![Dharshak's GitHub stats](https://github-readme-stats.vercel.app/api?username=dharshakch97&count_private=true&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dharshakch97&layout=compact)
-
-[linkedin]: https://www.linkedin.com/in/dharshakch97/
-[twitter]: https://twitter.com/ur__harsha
-[instagram]: https://www.instagram.com/d_harsha_k/
-[dev.to]: https://dev.to/dharshak
+[Portfolio](https://dharshakch97.github.io/Dh-s-portfolio/) · [LinkedIn](https://www.linkedin.com/in/dharshakch97/) · [X](https://twitter.com/ur__harsha) · [Instagram](https://www.instagram.com/hars__k/) · [dev.to](https://dev.to/dharshak)
